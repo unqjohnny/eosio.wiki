@@ -113,3 +113,18 @@ cpu bandwidth: (averaged over 3 days)
      limit:               -1 us   
 ```
 上面owner和active分别是我们创建时候的<public OwnerKey> <public ActiveKey>
+
+#### 2.5 使用账户testcurrency上传合约
+在上传合约前，确认一下当前是否有合约：
+```
+cleos get code testcurrency
+```
+返回：
+```
+code hash: 0000000000000000000000000000000000000000000000000000000000000000  //全为0表示没有合约
+```
+
+使用docker里面自带的合约代码上传合约（合约在安装目录的contracts下面，例如我的是/opt/eosio/bin/data-dir/contracts）
+```
+
+```
