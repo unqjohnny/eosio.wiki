@@ -43,8 +43,13 @@ docker安装成功后，进入nodeosd的docker内部，所有的操作，都是�
 Creating wallet: testwallet
 Save password to use in the future to unlock this wallet.
 Without password imported keys will not be retrievable.
-"PW5JW1jMDkCccRzp2L4FKzabu3KFjFxMHf6het9FzqL3CttHbtJQy"
+"PW5JW1*************CttHbtJQy"
 
 最后一行表示钱包的密码，可以用于解锁
 不加-n参数会创建一个默认钱包
+```
+
+####2.2 创建测试账户testcurrency
+```
+
 ```
