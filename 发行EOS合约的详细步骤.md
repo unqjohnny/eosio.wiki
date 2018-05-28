@@ -1,3 +1,5 @@
+本文简要介绍了发行eos合约的基本步骤
+
 ## 1、部署
 
 部署我是使用docker部署的，docker.yml如下(来源https://github.com/EOSIO/eos/tree/master/Docker)：
@@ -30,3 +32,5 @@ volumes:
   nodeos-data-volume:
   keosd-data-volume:
 ```
+
+## 2、本地发行合约
