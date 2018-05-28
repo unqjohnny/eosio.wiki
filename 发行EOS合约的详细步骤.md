@@ -34,3 +34,17 @@ volumes:
 ```
 
 ## 2、本地发行合约
+
+docker安装成功后，进入nodeosd的docker内部，所有的操作，都是基于cleos完成的。
+#### 2.1创建钱包
+```
+命令：cleos wallet create -n testwallet
+返回：
+Creating wallet: testwallet
+Save password to use in the future to unlock this wallet.
+Without password imported keys will not be retrievable.
+"PW5JW1jMDkCccRzp2L4FKzabu3KFjFxMHf6het9FzqL3CttHbtJQy"
+
+最后一行表示钱包的密码，可以用于解锁
+不加-n参数会创建一个默认钱包
+```
