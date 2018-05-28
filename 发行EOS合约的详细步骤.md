@@ -66,7 +66,7 @@ Public key: EOS8WXnwKyaV9zbVoh4aNPL5FrTjuPJkhiBPxfq95iWzCLyEr6t1g (public key)
 ```
 继续使用cleos create key创建一个key，作为ActiveKey。刚刚那个作为OwnerKey
 
-#### 2.3 将key倒入到钱包testcurrency
+#### 2.3 将key倒入到钱包testwallet
 命令:
 ```
 cleos wallet import -n testwallet 5KkZ****GLvZU8w  // (private ownerKey)
@@ -79,3 +79,37 @@ cleos wallet import -n testwallet 5Kef****QZx   //(private activateKey)
 cleos wallet unlock -n testwallet --password  PW5*******btJQy --unlock-timeout 3600
 //其中password就是创建钱包时候返回的password，unlock-timeout为失效时间，单位秒
 ```
+#### 2.4 创建账户testcurrency
+接下来，用cleos create account命令，创建账户testcurrency
+```
+cleos create account eosio testcurrency <public OwnerKey> <public ActiveKey>
+```
+返回：
+```
+#         eosio <= eosio::newaccount            {"creator":"eosio","name":"testcurrency","owner":{"threshold":1,"keys":[{"key":"EOS8XJ5yAQbACLAoy2Te...
+warning: transaction executed locally, but may not be confirmed by the network yet
+```
+表示创建成功，使用
+```
+cleos get account testcurrency
+```
+会看到如下返回：
+```
+privileged: false
+permissions: 
+     owner     1:    1 EOS8XJ5yAQbACLAoy2TeDBUkbFKQtXGsavZNU3kRKCZKTmx5VhVkg
+        active     1:    1 EOS8KjcTn5dRH5gEKHjPyGJDULDteM5SFnpBbqogaCy1jTRUfZay3
+memory: 
+     quota:        -1 bytes  used:      2.66 Kb   
+
+net bandwidth: (averaged over 3 days)
+     used:                -1 bytes
+     available:           -1 bytes
+     limit:               -1 bytes
+
+cpu bandwidth: (averaged over 3 days)
+     used:                -1 us   
+     available:           -1 us   
+     limit:               -1 us   
+```
+上面owner和active分别是我们创建时候的<public OwnerKey> <public ActiveKey>
