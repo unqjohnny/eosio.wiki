@@ -126,7 +126,13 @@ cleos get code testcurrency
 code hash: 0000000000000000000000000000000000000000000000000000000000000000  //全为0表示没有合约
 ```
 
-使用docker里面自带的合约代码上传合约（合约在安装目录的contracts下面，例如我的是/opt/eosio/bin/data-dir/contracts）
+使用docker里面自带的合约代码上传合约（合约在安装目录的contracts下面，例如我的是/opt/eosio/bin/data-dir/contracts）：
 ```
-
+cleos set contract testc /opt/eosio/bin/data-dir/contracts/eosio.token
+```
+返回：
+```
+#         eosio <= eosio::setcode               {"account":"testcurrency","vmtype":0,"vmversion":0,"code":"0061736d01000000017e1560037f7e7f0060057f7e7e7f7f...
+#         eosio <= eosio::setabi                {"account":"testcurrency","abi":"0e656f73696f3a3a6162692f312e30010c6163636f756e745f6e616d65046e616d65050874...
+warning: transaction executed locally, but may not be confirmed by the network yet
 ```
