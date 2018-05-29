@@ -136,3 +136,7 @@ cleos set contract testc /opt/eosio/bin/data-dir/contracts/eosio.token
 #         eosio <= eosio::setabi                {"account":"testcurrency","abi":"0e656f73696f3a3a6162692f312e30010c6163636f756e745f6e616d65046e616d65050874...
 warning: transaction executed locally, but may not be confirmed by the network yet
 ```
+
+此时若再次运行`cleos get code testcurrency`会返回： 
+
+`code hash: 641f336aa1d08526201599c3c0ddb7a646e5ac8f9fd2493f56414d0422a0f957`
