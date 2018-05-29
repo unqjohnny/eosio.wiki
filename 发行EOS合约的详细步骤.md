@@ -97,8 +97,8 @@ cleos get account testcurrency
 ```
 privileged: false
 permissions: 
-     owner     1:    1 EOS8XJ5yAQbACLAoy2TeDBUkbFKQtXGsavZNU3kRKCZKTmx5VhVkg
-        active     1:    1 EOS8KjcTn5dRH5gEKHjPyGJDULDteM5SFnpBbqogaCy1jTRUfZay3
+     owner     1:    1 EOS8WXnwKyaV9zbVoh4aNPL5FrTjuPJkhiBPxfq95iWzCLyEr6t1g
+        active     1:    1 EOS6553Pzdpy63USvpTnscHEmyKqyuNAAw2hhRmS5d4wJBLzvx8hA
 memory: 
      quota:        -1 bytes  used:      2.66 Kb   
 
@@ -111,6 +111,8 @@ cpu bandwidth: (averaged over 3 days)
      used:                -1 us   
      available:           -1 us   
      limit:               -1 us   
+
+ 
 ```
 上面owner和active分别是我们创建时候的<public OwnerKey> <public ActiveKey>
 
