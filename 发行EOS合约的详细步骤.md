@@ -116,7 +116,7 @@ cpu bandwidth: (averaged over 3 days)
 
  
 ```
-上面owner和active分别是我们创建时候的<public OwnerKey> <public ActiveKey>
+上面owner和active分别是我们创建时候的传入的 public-OwnerKey public-ActiveKey
 
 #### 2.5 使用账户testcurrency上传合约
 在上传合约前，确认一下当前是否有合约：
