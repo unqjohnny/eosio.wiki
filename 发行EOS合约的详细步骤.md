@@ -150,3 +150,21 @@ cleos push action testcurrency create '{"issuer":"testcurrency","maximum_supply"
 ```
 warning: transaction executed locally, but may not be confirmed by the network yet
 ```
+然后接着发行1000ABC到testcurency账号：
+```
+cleos push action testcurency issue '{"to":"testcurency","quantity":"1000.0000 ABC","memo":""}' --permission testc@active
+```
+查看余额：
+```
+cleos get table testcurency testcurency accounts
+```
+返回：
+```
+{
+  "rows": [{
+      "balance": "1000.0000 ABC"
+    }
+  ],
+  "more": false
+}
+```
