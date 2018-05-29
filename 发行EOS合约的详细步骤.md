@@ -140,3 +140,13 @@ warning: transaction executed locally, but may not be confirmed by the network y
 此时若再次运行`cleos get code testcurrency`会返回： 
 
 `code hash: 641f336aa1d08526201599c3c0ddb7a646e5ac8f9fd2493f56414d0422a0f957`
+
+#### 2.6 发行你的EOS代币
+上传好code后，接下来就可以发行你的EOS代币了，假设代币名字为ABC，那么使用如下命令：
+```
+cleos push action testcurrency create '{"issuer":"testcurrency","maximum_supply":"1000000.0000 ABC","can_freeze":"0","can_recall":"0","can_whitelist":"0"}' --permission testcurrency@active
+```
+返回:
+```
+warning: transaction executed locally, but may not be confirmed by the network yet
+```
