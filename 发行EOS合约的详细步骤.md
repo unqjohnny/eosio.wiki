@@ -130,7 +130,7 @@ code hash: 0000000000000000000000000000000000000000000000000000000000000000  //�
 
 使用docker里面自带的合约代码上传合约（合约在安装目录的contracts下面，例如我的是/opt/eosio/bin/data-dir/contracts）：
 ```
-cleos set contract testc /opt/eosio/bin/data-dir/contracts/eosio.token
+cleos set contract testcurrency /opt/eosio/bin/data-dir/contracts/eosio.token
 ```
 返回：
 ```
@@ -154,7 +154,7 @@ warning: transaction executed locally, but may not be confirmed by the network y
 ```
 然后接着发行1000ABC到testcurency账号：
 ```
-cleos push action testcurency issue '{"to":"testcurency","quantity":"1000.0000 ABC","memo":""}' --permission testc@active
+cleos push action testcurency issue '{"to":"testcurency","quantity":"1000.0000 ABC","memo":""}' --permission testcurrency@active
 ```
 查看余额：
 ```
