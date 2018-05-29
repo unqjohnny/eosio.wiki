@@ -168,3 +168,27 @@ cleos get table testcurency testcurency accounts
   "more": false
 }
 ```
+
+#### 2.7 转账测试
+接下来，我们转移100ABC到eosio账号
+```
+cleos push action testcurency transfer '{"from":"testcurency","to":"eosio","quantity":"100.0000 ABC","memo":"test transfer"}' --permission testcurency@active
+```
+返回：
+```
+#         testcurency <= testcurency::transfer              {"from":"testcurency","to":"eosio","quantity":"100.0000 ABC","memo":"test transfer"}
+#         eosio <= testcurency::transfer              {"from":"testcurency","to":"eosio","quantity":"100.0000 ABC","memo":"test transfer"}
+```
+接下来查看eosio余额 `cleos get table testcurency eosio accounts` 
+
+返回：
+```
+{
+  "rows": [{
+      "balance": "100.0000 ABC"
+    }
+  ],
+  "more": false
+}
+```
+说明eosio账号已经有了100ABC
