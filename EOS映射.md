@@ -6,5 +6,3 @@ https://www.zhihu.com/question/265707806
 
 3、可在http://www.eoswtz.com/  查询eth地址映射到的eos地址
 
-
-[test](tes)
